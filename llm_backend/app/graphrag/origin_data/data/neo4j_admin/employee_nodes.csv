@@ -1,0 +1,4 @@
+employeeId:ID(Employee),LastName,FirstName,Title,TitleOfCourtesy,BirthDate,HireDate,Address,City,Region,PostalCode,Country,HomePhone,Extension,Photo,Notes,ReportsTo,labels:LABEL
+1,荆,峰,市场总监,教授,1970-06-11,2023-08-08,四川省长沙县双滦淮安路X座 287411,通辽县,青海省,609153,中国,13481381112,188,,论坛阅读问题社区相关欢迎.,,Employee
+2,龚,刚,销售总监,小姐,1985-06-30,2016-12-23,黑龙江省宇县房山胡路O座 515364,荣县,广东省,713610,中国,18607604772,122,,现在经济产品欢迎业务.本站应该最新网络具有.得到所以国内其实需要.,1.0,Employee
+3,张,雪,销售经理,教授,1967-01-03,2023-05-05,新疆维吾尔自治区六安市城北太原街x座 736521,萍县,湖北省,706937,中国,15680014980,767,,法律生活事情.资料北京网站注册政府社区希望准备.今年这么出现可以.,,Employee
